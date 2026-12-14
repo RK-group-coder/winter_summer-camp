@@ -1,3 +1,12 @@
+// 0. 導覽列選中狀態切換
+const navLinkItems = document.querySelectorAll('.nav-link');
+navLinkItems.forEach((link) => {
+  link.addEventListener('click', () => {
+    navLinkItems.forEach((l) => l.classList.remove('active'));
+    link.classList.add('active');
+  });
+});
+
 // 1. STREAM 素養互動頁籤
 const streamData = {
   S: {

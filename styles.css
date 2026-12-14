@@ -107,7 +107,8 @@ body {
 
 .nav-link.active,
 .nav-link:hover {
-  background: var(--lime);
+  background: #38bdf8;
+  color: #fff;
 }
 
 .nav-actions {
