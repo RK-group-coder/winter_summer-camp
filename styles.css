@@ -527,14 +527,14 @@ body {
 
 /* 品牌介紹 2x2 粉彩膠囊標題風格 */
 #about {
-  background: #d8e4ef;
+  background: transparent;
 }
 
 .intro-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 36px 44px;
-  max-width: 880px;
+  gap: 40px 48px;
+  max-width: 760px;
   margin: 0 auto;
 }
 
@@ -547,9 +547,9 @@ body {
 }
 
 .intro-item h3 {
-  display: block;
+  display: inline-block;
   text-align: center;
-  padding: 12px 20px;
+  padding: 10px 26px;
   border-radius: 14px;
   font-size: 18px;
   font-weight: 900;
@@ -569,10 +569,11 @@ body {
 }
 
 .intro-item p {
-  font-size: 15px;
-  line-height: 1.75;
+  font-size: 17px;
+  line-height: 1.8;
   color: #1e293b;
-  padding: 0 6px;
+  max-width: 280px;
+  padding: 0 4px;
 }
 
 .intro-icon {
