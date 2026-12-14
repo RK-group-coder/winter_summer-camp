@@ -519,44 +519,54 @@ body {
   line-height: 1.5;
 }
 
-/* 品牌介紹 2x2 精緻卡片 */
+/* 品牌介紹 2x2 粉彩膠囊標題風格 */
+#about {
+  background: #d8e4ef;
+}
+
 .intro-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 24px;
-  max-width: 900px;
+  gap: 36px 44px;
+  max-width: 880px;
   margin: 0 auto;
-  counter-reset: intro-counter;
 }
 
 .intro-item {
-  position: relative;
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-left: 5px solid #38bdf8;
-  border-radius: 16px;
-  padding: 28px 28px 26px;
+  background: transparent;
+  border: none;
+  padding: 0;
   text-align: left;
-  box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-  counter-increment: intro-counter;
+  box-shadow: none;
 }
 
-.intro-item::before {
-  content: '0' counter(intro-counter);
-  display: inline-block;
-  font-size: 13px;
+.intro-item h3 {
+  display: block;
+  text-align: center;
+  padding: 12px 20px;
+  border-radius: 14px;
+  font-size: 18px;
   font-weight: 900;
-  color: #0284c7;
-  background: #e0f2fe;
-  padding: 3px 10px;
-  border-radius: 999px;
-  margin-bottom: 12px;
+  color: #2d2a2e;
+  margin-bottom: 16px;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.12);
 }
 
-.intro-item:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 16px 32px rgba(2, 132, 199, 0.12);
+.intro-item:nth-child(1) h3,
+.intro-item:nth-child(4) h3 {
+  background: #f3dcd8;
+}
+
+.intro-item:nth-child(2) h3,
+.intro-item:nth-child(3) h3 {
+  background: #e8eee8;
+}
+
+.intro-item p {
+  font-size: 15px;
+  line-height: 1.75;
+  color: #1e293b;
+  padding: 0 6px;
 }
 
 .intro-icon {
