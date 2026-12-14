@@ -964,8 +964,22 @@ body {
 
 .footer-qr-row {
   display: flex;
-  gap: 12px;
+  gap: 16px;
   margin-top: 12px;
+}
+
+.qr-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.qr-label {
+  color: #fff;
+  font-size: 14px;
+  font-weight: 900;
+  letter-spacing: 0.5px;
 }
 
 .footer-bottom-bar {
