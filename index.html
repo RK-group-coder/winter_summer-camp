@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>仁智教育 | 寒暑期營隊・STREAM 素養課程</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 導覽列 -->
+  <header class="navbar" id="top">
+    <div class="nav-container">
+      <a href="#top" class="brand-logo">
+        <svg class="logo-icon" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <ellipse cx="20" cy="22" rx="15" ry="6" transform="rotate(-18 20 22)" stroke="#1e293b" stroke-width="2.2"/>
+          <path d="M16 10H24L22 16L27 26C27.5 27 26.8 28 25.7 28H14.3C13.2 28 12.5 27 13 26L18 16L16 10Z" fill="#c8d936" stroke="#1e293b" stroke-width="2"/>
+          <circle cx="31" cy="11" r="2" fill="#38bdf8"/>
+          <circle cx="9" cy="14" r="1.5" fill="#f59e0b"/>
+        </svg>
+        <div class="logo-text">
+          <span class="logo-sub">renzhi.</span>
+          <span class="logo-main">仁智教育</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#top" class="nav-link active">首頁</a>
+        <a href="#camps" class="nav-link">2027 國小冬令營 ▾</a>
+        <a href="#services" class="nav-link">國中/準國中課程 ▾</a>
+        <a href="#about" class="nav-link">關於我們</a>
+        <a href="#stream" class="nav-link">課程總覽 ▾</a>
+        <a href="#contact" class="nav-link">聯絡我們</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" aria-label="搜尋" title="搜尋課程">🔍</button>
+        <button class="icon-btn" aria-label="會員" title="會員中心">👤</button>
+        <button class="icon-btn" id="openModalNav" aria-label="報名清單" title="立即報名">🛍️</button>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="選單">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero 區塊 -->
+  <section class="hero-section">
+    <!-- 裝飾線條圖示 -->
+    <svg class="deco-ruler" viewBox="0 0 80 80" fill="none">
+      <rect x="10" y="25" width="60" height="22" rx="3" transform="rotate(35 40 36)" stroke="#3f3f7a" stroke-width="2"/>
+      <path d="M25 23L30 28M33 29L38 34M41 35L46 40M49 41L54 46" stroke="#3f3f7a" stroke-width="2"/>
+    </svg>
+    <svg class="deco-flask" viewBox="0 0 90 90" fill="none">
+      <circle cx="52" cy="58" r="22" fill="#14b8a6" opacity="0.85"/>
+      <path d="M35 20L45 30L30 58C27 64 31 70 38 70H56C63 70 67 64 64 58L49 30L59 20" stroke="#3f3f7a" stroke-width="2.5" fill="none"/>
+      <circle cx="42" cy="55" r="3" fill="#fff"/>
+      <circle cx="50" cy="48" r="2" fill="#fff"/>
+    </svg>
+
+    <div class="hero-container">
+      <div class="hero-left">
+        <h1 class="hero-title">
+          仁智教育 <span class="hero-domain">renzhi.edu</span><br />
+          獨家課程優勢
+          <svg class="paper-plane" viewBox="0 0 48 48" fill="none">
+            <path d="M44 6L4 22L18 28L44 6Z" stroke="#3f3f7a" stroke-width="2.2" stroke-linejoin="round"/>
+            <path d="M44 6L28 42L18 28" stroke="#3f3f7a" stroke-width="2.2" stroke-linejoin="round"/>
+          </svg>
+        </h1>
+
+        <ul class="hero-list">
+          <li><span class="bullet-icon">📘</span> 首創<span class="hl-coral">STREAM素養課程</span></li>
+          <li><span class="bullet-icon">📘</span> 搭配<span class="hl-amber">108課綱編排課程</span></li>
+          <li><span class="bullet-icon">📘</span> 從觀察與手作<span class="hl-teal">啟蒙知識</span></li>
+          <li><span class="bullet-icon">📘</span> 主題式學習<span class="hl-blue">搭建鷹架</span></li>
+          <li><span class="bullet-icon">📘</span> 國小教師<span class="hl-coral">編審手冊紀錄本</span></li>
+          <li><span class="bullet-icon">📘</span> 全台灣超過<span class="hl-amber">百家合作機構</span></li>
+        </ul>
+      </div>
+
+      <div class="hero-right">
+        <div class="hero-blob-wrapper">
+          <div class="hero-photo-frame">
+            <!-- 營隊教室情境插畫 -->
+            <svg viewBox="0 0 420 320" class="classroom-svg" xmlns="http://www.w3.org/2000/svg">
+              <rect width="420" height="320" fill="#f8fafc"/>
+              <rect x="0" y="230" width="420" height="90" fill="#e2c799"/>
+              <rect x="30" y="40" width="180" height="95" rx="6" fill="#1e3a5f" stroke="#94a3b8" stroke-width="4"/>
+              <text x="55" y="85" fill="#fff" font-size="18" font-weight="bold">STREAM Lab</text>
+              <text x="55" y="112" fill="#c8d936" font-size="13">觀察 • 實驗 • 創造</text>
+              <!-- 老師 -->
+              <circle cx="265" cy="115" r="20" fill="#fbd38d"/>
+              <path d="M240 140C240 135 290 135 290 140L298 225H232L240 140Z" fill="#2563eb"/>
+              <!-- 學生桌椅 -->
+              <rect x="70" y="195" width="90" height="12" rx="4" fill="#cbd5e1"/>
+              <rect x="85" y="207" width="8" height="35" fill="#64748b"/>
+              <rect x="140" y="207" width="8" height="35" fill="#64748b"/>
+              <circle cx="115" cy="165" r="16" fill="#fbd38d"/>
+              <path d="M97 183H133L138 195H92L97 183Z" fill="#10b981"/>
+              <!-- 實驗器材 -->
+              <path d="M110 185L115 170L120 185Z" fill="#38bdf8"/>
+            </svg>
+          </div>
+          <div class="hero-badge-teal">
+            <span class="badge-small">STREAM主題式教學</span>
+            <strong>一起啟蒙孩子</strong>
+            <span class="badge-tiny">創造無限的想像力</span>
+          </div>
+          <div class="hero-badge-navy">
+            <span>renzhi.</span>
+            <strong>仁智教育</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 公司介紹 -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title"><span>公司介紹</span></h2>
+      <div class="intro-grid">
+        <div class="intro-item">
+          <div class="intro-icon">👨‍🏫</div>
+          <h3>教育專業</h3>
+          <p>一群擁有教育專業，教學熱忱的教師，為了理想齊聚一堂。</p>
+        </div>
+        <div class="intro-item">
+          <div class="intro-icon">⭐</div>
+          <h3>課程開發</h3>
+          <p>高度教育素養的課程專業度，讓我們在教育品牌中獨占鰲頭。</p>
+        </div>
+        <div class="intro-item">
+          <div class="intro-icon">🛠️</div>
+          <h3>STREAM教育</h3>
+          <p>最新的教育趨勢，引入探究能力的培養，翻轉孩子的學習知能。</p>
+        </div>
+        <div class="intro-item">
+          <div class="intro-icon">👍</div>
+          <h3>全人教育</h3>
+          <p>讓孩子學會鑑往知來，並培養學習潛力與動機，共創教育新世代。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 服務項目 -->
+  <section class="section" id="services">
+    <div class="container">
+      <h2 class="section-title"><span>服務項目</span></h2>
+      <div class="services-grid">
+        <div class="service-card coral">
+          <div class="service-img">🔬</div>
+          <h3>寒暑期營隊</h3>
+          <p>團隊深耕營隊有多年的經驗，每年寒、暑假會前往全台各大場館舉辦營隊，讓孩子能夠於營隊期間養成良好學習習慣，進而提升學習動機，展現自我。</p>
+        </div>
+        <div class="service-card teal">
+          <div class="service-img">💻</div>
+          <h3>線上課程</h3>
+          <p>數位時代的來臨，孩子們的科技素養一刻都不能等，我們搭建了完善的知識網絡，讓孩子從操作與玩樂中學習知識的奧妙，建立自主學習的良好風範。</p>
+        </div>
+        <div class="service-card blue">
+          <div class="service-img">🏫</div>
+          <h3>教育活動</h3>
+          <p>我們將邀請教學現場的教師、校長共同分享育兒心得，並不定期於各大書局、通路舉辦科學體驗課，歡迎加入我們共襄盛舉！</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 營隊主題輪播 -->
+  <section class="section" id="camps">
+    <div class="container">
+      <h2 class="section-title"><span>營隊主題</span></h2>
+      <div class="carousel-wrapper">
+        <button class="carousel-btn prev" id="campPrev" aria-label="上一頁">‹</button>
+        <div class="carousel-viewport">
+          <div class="carousel-track" id="campTrack">
+            <!-- 卡片 1 -->
+            <div class="camp-card" data-camp="科學魔術的奇幻世界">
+              <div class="camp-banner sky">
+                <span class="camp-tag">STREAM</span>
+                <h4>科學魔術的<br />奇幻世界</h4>
+                <p class="camp-sub">經典魔術再現<br />科學中的魔法奧秘</p>
+                <div class="camp-meta">
+                  <span>定價：NT$6800</span>
+                  <span>年級：國小一～四年級</span>
+                  <span>特色：科學、魔術、想像力</span>
+                </div>
+              </div>
+              <div class="camp-footer">
+                <h5>科學魔術的奇幻世界</h5>
+                <p>經典魔術再現・科學中的魔法奧秘</p>
+              </div>
+            </div>
+
+            <!-- 卡片 2 -->
+            <div class="camp-card" data-camp="飛行特攻隊-進階動力營">
+              <div class="camp-banner orange">
+                <span class="camp-tag">STREAM</span>
+                <h4>飛行特攻隊<br />進階動力營</h4>
+                <p class="camp-sub">傳承阿姆斯壯的勇氣<br />駕馭動力啟航吧！</p>
+                <div class="camp-meta">
+                  <span>課程費：NT$6800</span>
+                  <span>年級：國小三～六年級</span>
+                  <span>特色：空氣動力、機械結構</span>
+                </div>
+              </div>
+              <div class="camp-footer">
+                <h5>飛行特攻隊-進階動力營</h5>
+                <p>傳承阿姆斯壯的勇氣・駕馭動力啟航吧！</p>
+              </div>
+            </div>
+
+            <!-- 卡片 3 -->
+            <div class="camp-card" data-camp="宇宙文明探索王">
+              <div class="camp-banner dark">
+                <span class="camp-tag">STREAM</span>
+                <h4>宇宙文明<br />探索王</h4>
+                <p class="camp-sub">走入天文世界<br />探索未知的星際領域</p>
+                <div class="camp-meta">
+                  <span>定價：NT$6800</span>
+                  <span>年級：國小一～六年級</span>
+                  <span>特色：天文觀測、星際探索</span>
+                </div>
+              </div>
+              <div class="camp-footer">
+                <h5>宇宙文明探索王</h5>
+                <p>星際奧秘與人文世界・探索未知的星際領域</p>
+              </div>
+            </div>
+
+            <!-- 卡片 4 -->
+            <div class="camp-card" data-camp="小小建築師-結構大師營">
+              <div class="camp-banner green">
+                <span class="camp-tag">STREAM</span>
+                <h4>小小建築師<br />結構大師營</h4>
+                <p class="camp-sub">從幾何到力學<br />親手打造夢想城堡</p>
+                <div class="camp-meta">
+                  <span>定價：NT$6800</span>
+                  <span>年級：國小二～五年級</span>
+                  <span>特色：工程力學、空間美學</span>
+                </div>
+              </div>
+              <div class="camp-footer">
+                <h5>小小建築師-結構大師營</h5>
+                <p>從幾何到力學・親手打造夢想城堡</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-btn next" id="campNext" aria-label="下一頁">›</button>
+      </div>
+      <div class="carousel-dots" id="campDots"></div>
+    </div>
+  </section>
+
+  <!-- 親子推薦 -->
+  <section class="section" id="testimonials">
+    <div class="container">
+      <h2 class="section-title"><span>親子推薦</span></h2>
+      <div class="tablet-frame">
+        <div class="tablet-topbar">
+          <div class="tablet-brand">🧪 仁智教育</div>
+          <div class="tablet-status">📶 📡 <span class="battery">100</span></div>
+        </div>
+        <div class="tablet-screen">
+          <div class="chat-grid">
+            <div class="chat-bubble">
+              <p>謝謝老師每天用心地指導、安排課程，孩子學到很多，也變得更獨立了！</p>
+              <span class="chat-time">18:42</span>
+            </div>
+            <div class="chat-bubble">
+              <p>小孩回家後一直跟爸媽分享今天的課程很有趣 讚</p>
+              <span class="chat-time">20:16</span>
+            </div>
+            <div class="chat-bubble">
+              <p>老師好，孩子有跟我們分享彈力球的做法，還有氣體的類型，還好上課有說保護眼睛，視力的提醒！</p>
+              <span class="chat-time">21:07</span>
+            </div>
+            <div class="chat-bubble">
+              <p>今天回家有分享用水泥蓋房子的過程還有介紹萬里長城的烽火台</p>
+              <span class="chat-time">20:46</span>
+            </div>
+            <div class="chat-bubble">
+              <p>超用心 ❤️ 孩子很期待明天再去做實驗！謝謝辛苦的老師們！！</p>
+              <span class="chat-time">18:06</span>
+            </div>
+            <div class="chat-bubble">
+              <p>有分享今天學到的泰姬陵故事喔～ 還有使用了數學、對稱來蓋建築，很有趣，謝謝老師</p>
+              <span class="chat-time">21:08</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STREAM 素養課程 -->
+  <section class="section" id="stream">
+    <div class="container">
+      <h2 class="section-title"><span>STREAM</span></h2>
+      <p class="stream-intro">
+        STREAM：仁智教育致力於素養教育的發展，我們在課程中引入科學（Science）、科技（Technology）、閱讀（Reading）、工程（Engineering）、藝術（Arts）、數學（Mathematics）六大元素，完美契合課綱中重點探討的探究與實作能力，讓孩子能夠透過課程學習的知識解決生活問題，不只能夠接軌未來學程，更可以把知識帶著走！
+      </p>
+
+      <div class="stream-card">
+        <div class="stream-tabs" id="streamTabs">
+          <button class="stream-tab active" data-key="S">
+            <span class="tab-box">S<small>🔬</small></span>
+            <span class="tab-label">Science</span>
+          </button>
+          <button class="stream-tab" data-key="T">
+            <span class="tab-box">T<small>🧬</small></span>
+            <span class="tab-label">Technology</span>
+          </button>
+          <button class="stream-tab" data-key="R">
+            <span class="tab-box">R<small>🔎</small></span>
+            <span class="tab-label">Reading</span>
+          </button>
+          <button class="stream-tab" data-key="E">
+            <span class="tab-box">E<small>💡</small></span>
+            <span class="tab-label">Engineering</span>
+          </button>
+          <button class="stream-tab" data-key="A">
+            <span class="tab-box">A<small>🖌️</small></span>
+            <span class="tab-label">Art</span>
+          </button>
+          <button class="stream-tab" data-key="M">
+            <span class="tab-box">M<small>🧮</small></span>
+            <span class="tab-label">Mathematics</span>
+          </button>
+        </div>
+
+        <div class="stream-content" id="streamContent">
+          <div class="stream-visual" id="streamVisual">🔬</div>
+          <div class="stream-desc">
+            <h3 id="streamTitle">S - (科學)：</h3>
+            <p id="streamText">
+              科學是萬物的根基，孩子在仁智教育的課程中可以建立優秀的分析能力、實事求是的求學態度，並且在未來的 AI 科技中，能夠快速接軌產業發展所需的競爭力。
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 預約與 Footer -->
+  <section class="cta-footer-wrapper" id="contact">
+    <div class="sky-cta">
+      <div class="cta-center">
+        <div class="qr-card">
+          <div class="qr-mock">LINE QR</div>
+        </div>
+        <div class="cta-info">
+          <p class="cta-subtitle">預約孩子的未來</p>
+          <p class="cta-phone">02-2912-1688</p>
+          <button class="cta-btn" id="openModalBtn">立即報名</button>
+        </div>
+        <div class="qr-card">
+          <div class="qr-mock">FB QR</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="green-wave">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0,40 C320,120 720,0 1440,60 L1440,120 L0,120 Z" fill="#3ec870"/>
+      </svg>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>🧪 仁智教育</h4>
+          <p>
+            仁智教育希望能夠幫助孩子找到自我的價值，讓孩子在成長的過程中建立學習的成就感，課程經過教授、教師、校長等教育專家層層把關，讓孩子可以完整建構出對知識的熱情與興趣！讓我們與孩子攜手在 108 課綱的道路上，完成自己的夢想藍圖。
+          </p>
+        </div>
+        <div class="footer-col">
+          <h4>聯絡我們</h4>
+          <p class="footer-phone">02-2912-1688</p>
+          <p>週一至週五 8:30~18:30</p>
+          <p>建議以【官方LINE帳號】傳訊為主</p>
+          <div class="social-icons">
+            <a href="#contact" aria-label="Facebook">f</a>
+            <a href="#contact" aria-label="Instagram">📷</a>
+            <a href="#contact" aria-label="LINE">LINE</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>相關連結</h4>
+          <ul class="footer-links">
+            <li><a href="#contact">隱私政策</a></li>
+            <li><a href="#contact">服務條款</a></li>
+            <li><a href="#contact">退款政策</a></li>
+          </ul>
+        </div>
+      </div>
+    </footer>
+  </section>
+
+  <!-- 浮動按鈕 -->
+  <div class="floating-actions">
+    <button class="fab fab-plus" id="fabRegister" title="快速報名">+</button>
+    <a href="#top" class="fab fab-top" title="回到頂部">^</a>
+  </div>
+
+  <!-- 報名彈窗 -->
+  <div class="modal-backdrop" id="registerModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModalBtn">✕</button>
+      <h3>仁智教育 營隊報名預約</h3>
+      <form id="registerForm">
+        <label>學生姓名
+          <input type="text" required placeholder="請輸入學生姓名" />
+        </label>
+        <label>就讀年級
+          <select required>
+            <option value="">請選擇年級</option>
+            <option>國小一～二年級</option>
+            <option>國小三～四年級</option>
+            <option>國小五～六年級</option>
+            <option>國中／準國中</option>
+          </select>
+        </label>
+        <label>欲報名營隊主題
+          <select id="campSelect" required>
+            <option value="科學魔術的奇幻世界">科學魔術的奇幻世界</option>
+            <option value="飛行特攻隊-進階動力營">飛行特攻隊-進階動力營</option>
+            <option value="宇宙文明探索王">宇宙文明探索王</option>
+            <option value="小小建築師-結構大師營">小小建築師-結構大師營</option>
+          </select>
+        </label>
+        <label>家長聯絡電話
+          <input type="tel" required placeholder="09XX-XXX-XXX" />
+        </label>
+        <button type="submit" class="submit-btn">送出報名預約</button>
+      </form>
+      <p class="form-success" id="formSuccess" hidden>✅ 已收到您的報名預約！我們將於 1 個工作天內與您聯繫。</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
