@@ -539,11 +539,22 @@ body {
 }
 
 .intro-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
   background: transparent;
   border: none;
   padding: 0;
   text-align: left;
   box-shadow: none;
+}
+
+.intro-art {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  opacity: 0.9;
 }
 
 .intro-item h3 {
