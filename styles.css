@@ -456,6 +456,22 @@ body {
   padding: 56px 0;
 }
 
+.stream-band-title {
+  text-align: center;
+  font-size: clamp(26px, 3.5vw, 36px);
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 36px;
+  letter-spacing: 1px;
+}
+
+.c-s { color: #fb5b75; }
+.c-t { color: #84cc16; }
+.c-r { color: #c084fc; }
+.c-e { color: #0ea5e9; }
+.c-a { color: #f48fb1; }
+.c-m { color: #818cf8; }
+
 .stream-hex-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
