@@ -320,12 +320,61 @@ body {
   z-index: 1;
 }
 
-/* 公司介紹 */
+/* 品牌介紹 2x2 便利貼 */
 .intro-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 28px;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 32px;
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.intro-item {
+  position: relative;
+  padding: 34px 28px 28px;
+  border-radius: 4px;
   text-align: center;
+  box-shadow:
+    inset 0 0 18px rgba(120, 80, 30, 0.12),
+    0 10px 22px rgba(15, 23, 42, 0.12);
+  transition: transform 0.25s ease;
+}
+
+.intro-item::before {
+  content: '';
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 64px;
+  height: 18px;
+  background: rgba(255, 255, 255, 0.55);
+  border: 1px dashed rgba(148, 163, 184, 0.45);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.intro-item:nth-child(1) {
+  background: linear-gradient(135deg, #fef3c7, #fde68a);
+  transform: rotate(-1.5deg);
+}
+
+.intro-item:nth-child(2) {
+  background: linear-gradient(135deg, #d1fae5, #a7f3d0);
+  transform: rotate(1.3deg);
+}
+
+.intro-item:nth-child(3) {
+  background: linear-gradient(135deg, #e0f2fe, #bae6fd);
+  transform: rotate(1deg);
+}
+
+.intro-item:nth-child(4) {
+  background: linear-gradient(135deg, #ffe4e6, #fecdd3);
+  transform: rotate(-1.4deg);
+}
+
+.intro-item:hover {
+  transform: rotate(0deg) translateY(-4px);
 }
 
 .intro-icon {
