@@ -5,8 +5,8 @@
   --coral: #e56b6f;
   --teal: #4ca68a;
   --blue: #4a72a8;
-  --sky-cta: #95a7f0;
-  --green-footer: #3ec870;
+  --sky-cta: #38bdf8;
+  --green-footer: #0284c7;
   --text-dark: #1e293b;
   --text-muted: #475569;
 }
@@ -898,7 +898,7 @@ body {
 }
 
 .site-footer {
-  background: var(--green-footer);
+  background: transparent;
   padding: 24px 24px 56px;
 }
 
