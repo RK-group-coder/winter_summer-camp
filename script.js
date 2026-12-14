@@ -72,7 +72,7 @@ function closeModal() {
 
 if (openModalBtn) openModalBtn.addEventListener('click', () => openModal());
 openModalNav.addEventListener('click', () => openModal());
-fabRegister.addEventListener('click', () => openModal());
+if (fabRegister) fabRegister.addEventListener('click', () => openModal());
 closeModalBtn.addEventListener('click', closeModal);
 registerModal.addEventListener('click', (e) => {
   if (e.target === registerModal) closeModal();
