@@ -965,7 +965,30 @@ body {
 .footer-qr-row {
   display: flex;
   gap: 12px;
-  margin-top: 18px;
+  margin-top: 12px;
+}
+
+.footer-bottom-bar {
+  max-width: 1040px;
+  margin: 28px auto 0;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+}
+
+.footer-bottom-bar a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  opacity: 0.92;
+}
+
+.footer-bottom-bar a:hover {
+  text-decoration: underline;
+  opacity: 1;
 }
 
 /* 浮動按鈕 */
