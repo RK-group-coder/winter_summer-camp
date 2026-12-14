@@ -285,14 +285,33 @@ body {
 .section-title span::before {
   content: '';
   position: absolute;
-  top: -10px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 18px;
-  height: 18px;
+  top: -16px;
+  left: 52%;
+  transform: translateX(-50%) rotate(22deg);
+  width: 20px;
+  height: 20px;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 35%, #f87171, #dc2626 70%);
-  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.35), inset 0 -2px 3px rgba(0, 0, 0, 0.2);
+  background: radial-gradient(circle at 30% 28%, #fca5a5, #ef4444 45%, #b91c1c 85%);
+  box-shadow:
+    -3px 6px 8px rgba(0, 0, 0, 0.32),
+    inset 0 -3px 4px rgba(0, 0, 0, 0.28),
+    inset 2px 2px 3px rgba(255, 255, 255, 0.45);
+  z-index: 2;
+}
+
+.section-title span::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  width: 3px;
+  height: 11px;
+  background: linear-gradient(90deg, #94a3b8, #e2e8f0, #64748b);
+  transform: translateX(-50%) rotate(22deg);
+  transform-origin: bottom center;
+  border-radius: 0 0 2px 2px;
+  box-shadow: -2px 3px 4px rgba(0, 0, 0, 0.35);
+  z-index: 1;
 }
 
 /* 公司介紹 */
