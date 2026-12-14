@@ -1064,23 +1064,31 @@ body {
 
 .social-icons {
   display: flex;
-  gap: 10px;
-  margin-top: 14px;
+  gap: 12px;
+  margin-top: 16px;
 }
 
 .social-icons a {
-  width: 34px;
-  height: 34px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
-  background: #fff;
-  color: var(--text-dark);
+  color: #fff;
   display: flex;
   align-items: center;
   justify-content: center;
   text-decoration: none;
-  font-weight: 700;
-  font-size: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease;
 }
+
+.social-icons a:hover {
+  transform: translateY(-3px);
+}
+
+.social-fb { background: #1877f2; }
+.social-ig { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.social-threads { background: #000000; }
+.social-line { background: #06c755; }
 
 .footer-links {
   list-style: none;
