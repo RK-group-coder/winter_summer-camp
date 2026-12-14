@@ -435,6 +435,13 @@ body {
   object-fit: cover;
 }
 
+.teacher-name {
+  font-size: 26px;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 12px;
+}
+
 .teacher-badges {
   display: flex;
   flex-wrap: wrap;
