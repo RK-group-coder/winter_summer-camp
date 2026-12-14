@@ -1098,6 +1098,52 @@ body {
   font-size: 14px;
 }
 
+#authForm {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+#authForm label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#authForm input {
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.auth-tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 10px;
+}
+
+.auth-tab {
+  flex: 1;
+  padding: 8px;
+  border: none;
+  background: #f1f5f9;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-muted);
+  cursor: pointer;
+}
+
+.auth-tab.active {
+  background: var(--navy);
+  color: #fff;
+}
+
 .submit-btn {
   margin-top: 6px;
   padding: 12px;

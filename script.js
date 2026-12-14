@@ -89,3 +89,54 @@ registerForm.addEventListener('submit', (e) => {
   registerForm.reset();
 });
 
+// 4. 會員登入／註冊彈窗
+const authModal = document.getElementById('authModal');
+const openAuthBtn = document.getElementById('openAuthBtn');
+const closeAuthBtn = document.getElementById('closeAuthBtn');
+const authTabs = document.querySelectorAll('.auth-tab');
+const authNameField = document.getElementById('authNameField');
+const authSubmitBtn = document.getElementById('authSubmitBtn');
+const authForm = document.getElementById('authForm');
+const authSuccess = document.getElementById('authSuccess');
+
+let authMode = 'login';
+
+if (openAuthBtn) {
+  openAuthBtn.addEventListener('click', () => {
+    authSuccess.hidden = true;
+    authModal.classList.add('open');
+  });
+}
+
+if (closeAuthBtn) {
+  closeAuthBtn.addEventListener('click', () => authModal.classList.remove('open'));
+}
+
+if (authModal) {
+  authModal.addEventListener('click', (e) => {
+    if (e.target === authModal) authModal.classList.remove('open');
+  });
+}
+
+authTabs.forEach((tab) => {
+  tab.addEventListener('click', () => {
+    authTabs.forEach((t) => t.classList.remove('active'));
+    tab.classList.add('active');
+    authMode = tab.dataset.auth;
+    authNameField.style.display = authMode === 'register' ? 'flex' : 'none';
+    authSubmitBtn.textContent = authMode === 'register' ? '註冊帳號' : '登入';
+    authSuccess.hidden = true;
+  });
+});
+
+if (authForm) {
+  authForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    authSuccess.textContent = authMode === 'register'
+      ? '✅ 註冊成功！歡迎加入仁智教育。'
+      : '✅ 登入成功！';
+    authSuccess.hidden = false;
+    authForm.reset();
+  });
+}
+

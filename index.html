@@ -31,9 +31,7 @@
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn" aria-label="搜尋" title="搜尋課程">🔍</button>
-        <button class="icon-btn" aria-label="會員" title="會員中心">👤</button>
-        <button class="icon-btn" id="openModalNav" aria-label="報名清單" title="立即報名">🛍️</button>
+        <button class="icon-btn" id="openAuthBtn" aria-label="會員登入／註冊" title="會員登入／註冊">👤</button>
         <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="選單">☰</button>
       </div>
     </div>
@@ -307,6 +305,30 @@
         <button type="submit" class="submit-btn">送出報名預約</button>
       </form>
       <p class="form-success" id="formSuccess" hidden>✅ 已收到您的報名預約！我們將於 1 個工作天內與您聯繫。</p>
+    </div>
+  </div>
+
+  <!-- 會員登入／註冊彈窗 -->
+  <div class="modal-backdrop" id="authModal">
+    <div class="modal-box">
+      <button class="modal-close" id="closeAuthBtn">✕</button>
+      <div class="auth-tabs">
+        <button type="button" class="auth-tab active" data-auth="login">會員登入</button>
+        <button type="button" class="auth-tab" data-auth="register">註冊帳號</button>
+      </div>
+      <form id="authForm">
+        <label id="authNameField" style="display:none;">家長姓名
+          <input type="text" placeholder="請輸入您的姓名" />
+        </label>
+        <label>電子郵件 / 手機號碼
+          <input type="text" required placeholder="請輸入 Email 或手機號碼" />
+        </label>
+        <label>密碼
+          <input type="password" required placeholder="請輸入密碼" />
+        </label>
+        <button type="submit" class="submit-btn" id="authSubmitBtn">登入</button>
+      </form>
+      <p class="form-success" id="authSuccess" hidden></p>
     </div>
   </div>
 
