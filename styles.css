@@ -962,6 +962,12 @@ body {
   display: inline-block;
 }
 
+.footer-qr-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 18px;
+}
+
 /* 浮動按鈕 */
 .floating-actions {
   position: fixed;

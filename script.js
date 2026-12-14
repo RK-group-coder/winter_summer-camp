@@ -70,7 +70,7 @@ function closeModal() {
   registerModal.classList.remove('open');
 }
 
-openModalBtn.addEventListener('click', () => openModal());
+if (openModalBtn) openModalBtn.addEventListener('click', () => openModal());
 openModalNav.addEventListener('click', () => openModal());
 fabRegister.addEventListener('click', () => openModal());
 closeModalBtn.addEventListener('click', closeModal);
