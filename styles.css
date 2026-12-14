@@ -442,11 +442,13 @@ body {
   margin-bottom: 12px;
 }
 
-.teacher-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 16px;
+.teacher-bullets {
+  list-style: disc;
+  margin: 14px 0 22px 20px;
+  color: #111827;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.9;
 }
 
 .teacher-info h3 {
