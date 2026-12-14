@@ -79,7 +79,10 @@ function closeModal() {
   registerModal.classList.remove('open');
 }
 
-if (openModalBtn) openModalBtn.addEventListener('click', () => openModal());
+const heroRegisterBtn = document.getElementById('heroRegisterBtn');
+if (heroRegisterBtn) {
+  heroRegisterBtn.addEventListener('click', () => openModal('2027 寒假首發・STREAM 素養探索實作營'));
+}
 openModalNav.addEventListener('click', () => openModal());
 if (fabRegister) fabRegister.addEventListener('click', () => openModal());
 closeModalBtn.addEventListener('click', closeModal);
