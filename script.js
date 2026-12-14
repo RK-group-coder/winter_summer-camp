@@ -1,46 +1,4 @@
-// 1. 營隊主題輪播
-const campTrack = document.getElementById('campTrack');
-const campPrev = document.getElementById('campPrev');
-const campNext = document.getElementById('campNext');
-const campDots = document.getElementById('campDots');
-const campCards = document.querySelectorAll('.camp-card');
-
-let currentIndex = 0;
-
-function getVisibleCount() {
-  return window.innerWidth <= 900 ? 1 : 3;
-}
-
-function getMaxIndex() {
-  return Math.max(0, campCards.length - getVisibleCount());
-}
-
-function renderDots() {
-  campDots.innerHTML = '';
-  const max = getMaxIndex();
-  for (let i = 0; i <= max; i++) {
-    const dot = document.createElement('button');
-    dot.className = 'carousel-dot' + (i === currentIndex ? ' active' : '');
-    dot.setAttribute('aria-label', `第 ${i + 1} 頁`);
-    dot.addEventListener('click', () => goToSlide(i));
-    campDots.appendChild(dot);
-  }
-}
-
-function goToSlide(index) {
-  const max = getMaxIndex();
-  currentIndex = Math.max(0, Math.min(index, max));
-  const cardWidth = campCards[0].offsetWidth + 24;
-  campTrack.style.transform = `translateX(-${currentIndex * cardWidth}px)`;
-  renderDots();
-}
-
-campPrev.addEventListener('click', () => goToSlide(currentIndex - 1));
-campNext.addEventListener('click', () => goToSlide(currentIndex + 1));
-window.addEventListener('resize', () => goToSlide(currentIndex));
-renderDots();
-
-// 2. STREAM 素養互動頁籤
+// 1. STREAM 素養互動頁籤
 const streamData = {
   S: {
     icon: '🔬',
@@ -120,12 +78,14 @@ registerModal.addEventListener('click', (e) => {
   if (e.target === registerModal) closeModal();
 });
 
-campCards.forEach((card) => {
-  card.addEventListener('click', () => openModal(card.dataset.camp));
-});
+const flagshipRegisterBtn = document.getElementById('flagshipRegisterBtn');
+if (flagshipRegisterBtn) {
+  flagshipRegisterBtn.addEventListener('click', () => openModal('2027 寒假首發・STREAM 素養探索實作營'));
+}
 
 registerForm.addEventListener('submit', (e) => {
   e.preventDefault();
   formSuccess.hidden = false;
   registerForm.reset();
 });
+
