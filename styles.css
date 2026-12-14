@@ -465,12 +465,18 @@ body {
   letter-spacing: 1px;
 }
 
-.c-s { color: #fb5b75; }
-.c-t { color: #84cc16; }
-.c-r { color: #c084fc; }
-.c-e { color: #0ea5e9; }
-.c-a { color: #f48fb1; }
-.c-m { color: #818cf8; }
+.stream-band-title span {
+  display: inline-block;
+  font-size: clamp(34px, 4.8vw, 52px);
+  margin: 0 2px;
+}
+
+.c-s { color: #fb5b75; transform: rotate(-8deg) translateY(-2px); }
+.c-t { color: #84cc16; transform: rotate(6deg) translateY(2px); }
+.c-r { color: #c084fc; transform: rotate(-5deg) translateY(-1px); }
+.c-e { color: #0ea5e9; transform: rotate(8deg) translateY(2px); }
+.c-a { color: #f48fb1; transform: rotate(-7deg) translateY(-2px); }
+.c-m { color: #818cf8; transform: rotate(5deg) translateY(1px); }
 
 .stream-hex-grid {
   display: grid;
