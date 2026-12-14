@@ -450,6 +450,59 @@ body {
   color: var(--text-muted);
 }
 
+/* STREAM 六角形橫幅介紹 */
+.stream-hex-band {
+  background: #eef0f4;
+  padding: 56px 0;
+}
+
+.stream-hex-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px 28px;
+  max-width: 1040px;
+  margin: 0 auto;
+}
+
+.stream-hex-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.hex-badge {
+  flex-shrink: 0;
+  width: 54px;
+  height: 60px;
+  clip-path: polygon(50% 0%, 95% 25%, 95% 75%, 50% 100%, 5% 75%, 5% 25%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 900;
+}
+
+.hex-s { background: #fb5b75; }
+.hex-t { background: #a8e063; }
+.hex-r { background: #c084fc; }
+.hex-e { background: #56ccf2; }
+.hex-a { background: #f48fb1; }
+.hex-m { background: #818cf8; }
+
+.hex-text h4 {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--text-dark);
+  margin-bottom: 4px;
+}
+
+.hex-text p {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
 /* 品牌介紹 2x2 精緻卡片 */
 .intro-grid {
   display: grid;
@@ -1334,6 +1387,7 @@ body {
   .hero-container,
   .intro-grid,
   .teachers-grid,
+  .stream-hex-grid,
   .services-grid,
   .flagship-highlights,
   .chat-grid,
