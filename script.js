@@ -10,10 +10,14 @@ if (mobileMenuBtn && navLinksEl) {
 }
 
 navLinkItems.forEach((link) => {
-  link.addEventListener('click', () => {
+  link.addEventListener('click', (e) => {
     navLinkItems.forEach((l) => l.classList.remove('active'));
     link.classList.add('active');
     if (navLinksEl) navLinksEl.classList.remove('open');
+    if (link.getAttribute('href') === '#top') {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
   });
 });
 
