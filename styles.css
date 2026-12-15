@@ -816,23 +816,38 @@ body {
   margin-bottom: 26px;
 }
 
-.craft-head h3 {
-  font-size: clamp(30px, 4.4vw, 48px);
+.craft-sticker-title {
+  font-size: clamp(32px, 4.4vw, 48px);
   font-weight: 900;
-  color: #4c1d95;
-  line-height: 1.15;
-  text-shadow: 3px 3px 0 #fff, 0 0 12px rgba(255, 255, 255, 0.9);
+  line-height: 1.3;
+  letter-spacing: 3px;
 }
 
-.craft-head h3 span {
-  color: #b91c1c;
+.craft-sticker-title .title-red {
+  color: #a32626;
+  -webkit-text-stroke: 7px #ffffff;
+  paint-order: stroke fill;
+  filter: drop-shadow(0 4px 6px rgba(15, 23, 42, 0.14));
 }
 
-.craft-head p {
-  margin-top: 6px;
+.craft-sticker-title .title-purple {
+  color: #3f388c;
+  -webkit-text-stroke: 7px #ffffff;
+  paint-order: stroke fill;
+  filter: drop-shadow(0 4px 6px rgba(15, 23, 42, 0.14));
+}
+
+.craft-learning-summary {
+  margin-top: 12px;
   font-size: 15px;
   font-weight: 700;
-  color: #7c2d12;
+  color: #475569;
+  line-height: 1.7;
+  max-width: 680px;
+}
+
+.craft-learning-summary strong {
+  color: #b91c1c;
 }
 
 .craft-head-tags {
