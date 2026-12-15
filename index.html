@@ -600,35 +600,21 @@
     </footer>
   </section>
 
-  <!-- 報名彈窗 -->
+  <!-- 報名彈窗（導向官方 LINE） -->
   <div class="modal-backdrop" id="registerModal">
-    <div class="modal-box">
+    <div class="modal-box" style="text-align:center;">
       <button class="modal-close" id="closeModalBtn">✕</button>
-      <h3>仁智教育 營隊報名預約</h3>
-      <form id="registerForm">
-        <label>學生姓名
-          <input type="text" required placeholder="請輸入學生姓名" />
-        </label>
-        <label>就讀年級
-          <select required>
-            <option value="">請選擇年級</option>
-            <option>國小一～二年級</option>
-            <option>國小三～四年級</option>
-            <option>國小五～六年級</option>
-            <option>國中／準國中</option>
-          </select>
-        </label>
-        <label>欲報名營隊主題
-          <select id="campSelect" required>
-            <option value="2027 寒假首發・STREAM 素養探索實作營">2027 寒假首發・STREAM 素養探索實作營</option>
-          </select>
-        </label>
-        <label>家長聯絡電話
-          <input type="tel" required placeholder="09XX-XXX-XXX" />
-        </label>
-        <button type="submit" class="submit-btn">送出報名預約</button>
-      </form>
-      <p class="form-success" id="formSuccess" hidden>✅ 已收到您的報名預約！我們將於 1 個工作天內與您聯繫。</p>
+      <h3>仁智教育 JZ 營隊報名</h3>
+      <p class="line-modal-desc">
+        報名請私訊官方 LINE，將有專員回覆並協助完成名額預定！
+      </p>
+      <div class="line-modal-qr">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://line.me/R/ti/p/@531gfzwd" alt="仁智教育官方 LINE QR Code" width="150" height="150" />
+      </div>
+      <a href="https://line.me/R/ti/p/@531gfzwd" target="_blank" rel="noopener noreferrer" class="line-modal-btn">
+        前往官方 LINE 私訊報名（@531gfzwd）
+      </a>
+      <p class="line-modal-sub">服務專線：0903383712｜週一至週日 9:00~21:00</p>
     </div>
   </div>
 

@@ -2118,6 +2118,51 @@ section[id] {
   color: #fff;
 }
 
+.line-modal-desc {
+  font-size: 16px;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.line-modal-qr {
+  display: inline-block;
+  padding: 10px;
+  border: 2px solid #e2e8f0;
+  border-radius: 14px;
+  margin-bottom: 18px;
+  background: #fff;
+}
+
+.line-modal-qr img {
+  display: block;
+}
+
+.line-modal-btn {
+  display: block;
+  width: 100%;
+  padding: 13px 18px;
+  border-radius: 12px;
+  background: #06c755;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 900;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(6, 199, 85, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.line-modal-btn:hover {
+  transform: translateY(-2px);
+}
+
+.line-modal-sub {
+  margin-top: 14px;
+  font-size: 13px;
+  color: #64748b;
+}
+
 .policy-modal-box {
   max-width: 680px;
   max-height: 82vh;

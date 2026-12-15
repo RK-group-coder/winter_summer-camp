@@ -82,11 +82,11 @@ const registerForm = document.getElementById('registerForm');
 const formSuccess = document.getElementById('formSuccess');
 
 function openModal(campName) {
-  if (campName) {
+  if (campName && campSelect) {
     campSelect.value = campName;
   }
-  formSuccess.hidden = true;
-  registerModal.classList.add('open');
+  if (formSuccess) formSuccess.hidden = true;
+  if (registerModal) registerModal.classList.add('open');
 }
 
 function closeModal() {
@@ -111,11 +111,13 @@ if (flagshipRegisterBtn) {
   flagshipRegisterBtn.addEventListener('click', () => openModal('2027 寒假首發・STREAM 素養探索實作營'));
 }
 
-registerForm.addEventListener('submit', (e) => {
-  e.preventDefault();
-  formSuccess.hidden = false;
-  registerForm.reset();
-});
+if (registerForm) {
+  registerForm.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (formSuccess) formSuccess.hidden = false;
+    registerForm.reset();
+  });
+}
 
 // 4. 會員登入／註冊彈窗
 const authModal = document.getElementById('authModal');
