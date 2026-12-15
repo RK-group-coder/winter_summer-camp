@@ -732,11 +732,11 @@ body {
 }
 
 .schedule-board {
-  background: #f0f9ff;
-  border: 3px solid #7dd3fc;
-  border-radius: 24px;
-  padding: 28px;
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+  background: #ffffff;
+  border: 12px solid #b47b44;
+  border-radius: 22px;
+  padding: 20px 22px;
+  box-shadow: inset 0 0 0 2px #d9a066, 0 18px 40px rgba(15, 23, 42, 0.28);
   margin-bottom: 40px;
 }
 
@@ -909,26 +909,28 @@ body {
 
 .schedule-table {
   width: 100%;
-  min-width: 760px;
+  min-width: 740px;
   border-collapse: separate;
-  border-spacing: 6px;
+  border-spacing: 4px;
   text-align: center;
-  font-size: 13px;
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
 }
 
 .schedule-table th {
-  background: #38bdf8;
+  background: #0284c7;
   color: #fff;
-  padding: 10px 8px;
-  border-radius: 10px;
-  font-size: 14px;
+  padding: 8px 6px;
+  border-radius: 8px;
+  font-size: 15px;
   font-weight: 900;
 }
 
 .schedule-table td {
-  padding: 10px 10px;
-  border-radius: 10px;
-  line-height: 1.55;
+  padding: 7px 8px;
+  border-radius: 8px;
+  line-height: 1.45;
   vertical-align: middle;
 }
 
