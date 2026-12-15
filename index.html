@@ -592,10 +592,10 @@
         </div>
       </div>
       <div class="footer-bottom-bar">
-        <a href="#contact">隱私政策</a>
-        <a href="#contact">服務條款</a>
-        <a href="#contact">退款政策</a>
-        <a href="#contact">防詐騙宣導</a>
+        <a href="#" class="policy-link" data-policy="privacy">隱私政策</a>
+        <a href="#" class="policy-link" data-policy="terms">服務條款</a>
+        <a href="#" class="policy-link" data-policy="refund">退款政策</a>
+        <a href="#" class="policy-link" data-policy="antifraud">防詐騙宣導</a>
       </div>
     </footer>
   </section>
@@ -653,6 +653,15 @@
         <button type="submit" class="submit-btn" id="authSubmitBtn">登入</button>
       </form>
       <p class="form-success" id="authSuccess" hidden></p>
+    </div>
+  </div>
+
+  <!-- 政策條款閱讀彈窗（白紙黑字） -->
+  <div class="modal-backdrop" id="policyModal">
+    <div class="modal-box policy-modal-box">
+      <button class="modal-close" id="closePolicyBtn" aria-label="關閉">✕</button>
+      <h3 id="policyTitle"></h3>
+      <div class="policy-body" id="policyBody"></div>
     </div>
   </div>
 

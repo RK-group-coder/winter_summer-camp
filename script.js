@@ -166,3 +166,106 @@ if (authForm) {
   });
 }
 
+// 5. 政策條款白紙黑字閱讀彈窗
+const policyContent = {
+  privacy: {
+    title: '隱私權政策',
+    html: `
+      <p>仁智教育 JZ（以下簡稱「本團隊」）重視每位家長與學員的個人資料保護，依據中華民國《個人資料保護法》訂定本隱私權政策，說明本團隊如何蒐集、處理及利用您的個人資料。</p>
+      <h4>一、資料蒐集範圍與目的</h4>
+      <ul>
+        <li>報名營隊及課程諮詢時，本團隊將蒐集家長姓名、聯絡電話、電子郵件、學員姓名、就讀年級及必要之健康或飲食注意事項。</li>
+        <li>上述資料僅用於課程報名確認、營期通知、緊急聯繫、保險投保（如有）及售後服務使用，絕不挪作他用或出售予第三方。</li>
+      </ul>
+      <h4>二、營期活動紀錄照片</h4>
+      <p>營隊期間所拍攝之教學及活動紀錄照片，將透過官方 LINE 提供予報名家長留念。若家長不同意學員肖像用於本團隊官網或社群之教學成果展示，得於報名前或營期中隨時告知，本團隊將完全尊重並妥善處理。</p>
+      <h4>三、個人資料保護與權利行使</h4>
+      <p>您可隨時透過官方 LINE（@531gfzwd）或服務專線（0903383712）請求查詢、閱覽、更正或刪除您的個人資料。</p>
+    `
+  },
+  terms: {
+    title: '服務條款',
+    html: `
+      <p>歡迎報名參加仁智教育 JZ 所舉辦之寒暑期營隊與相關課程。當您完成報名程序時，即表示已詳細閱讀、瞭解並同意遵守以下條款：</p>
+      <h4>一、報名與名額保留</h4>
+      <ul>
+        <li>本營隊採精緻小班制（單堂上限 20 位學員），名額依完成報名與繳費之順序保留。</li>
+        <li>學員報名時請確認符合建議年級，以確保最佳學習體驗。</li>
+      </ul>
+      <h4>二、課堂安全與學習規範</h4>
+      <ul>
+        <li>為維護全體學員安全，學員應遵守授課導師與助教之實驗及手作操作指示，切勿任意奔跑或擅離教室。</li>
+        <li>手機管理採取信任制，不強制統一收取；惟若學員於課堂中頻繁使用手機影響學習，經老師多次提醒未改善者，將暫時代為保管並於當日放學時歸還。</li>
+      </ul>
+      <h4>三、天災或不可抗力因素</h4>
+      <p>若營隊期間遇颱風、地震等天災，經當地縣市政府宣布停止上班上課，本團隊將配合停課並另行公告補課或按比例退費方案，保障學員安全與權益。</p>
+      <h4>四、智慧財產權</h4>
+      <p>本網站與營隊課程之講義、教案、圖片及品牌標誌均受智慧財產權保護，未經本團隊書面同意，請勿轉載或作商業使用。</p>
+    `
+  },
+  refund: {
+    title: '退款政策',
+    html: `
+      <p>為保障家長與學員之消費權益，並兼顧小班制教材備料與場地成本，仁智教育 JZ 退費標準如下：</p>
+      <h4>一、退費計算標準</h4>
+      <ul>
+        <li><strong>開課前 30 日（含）以上申請</strong>：退還已繳總費用之 <strong>100%</strong>（扣除轉帳手續費）。</li>
+        <li><strong>開課前 15 日至 29 日申請</strong>：退還已繳總費用之 <strong>90%</strong>。</li>
+        <li><strong>開課前 7 日至 14 日申請</strong>：退還已繳總費用之 <strong>80%</strong>。</li>
+        <li><strong>開課前 1 日至 6 日申請</strong>：因教材包與餐點已完成訂購，退還已繳總費用之 <strong>70%</strong>。</li>
+        <li><strong>開課當日及開課後</strong>：原則上不予退費；若因法定傳染病或重大傷病無法出席（需附醫療證明），本團隊將提供未參與之手作材料包，並協助討論折抵未來梯次或名額轉讓方案。</li>
+      </ul>
+      <h4>二、名額轉讓</h4>
+      <p>若學員臨時無法參加，最遲於開課前 3 日聯繫官方 LINE，可免費將名額轉讓予其他符合年級之親友學員。</p>
+      <h4>三、退費申請方式</h4>
+      <p>請私訊官方 LINE（<strong>@531gfzwd</strong>）提供學員姓名、報名梯次與退款帳戶資訊，本團隊將於確認後 7 個工作天內完成匯款。</p>
+    `
+  },
+  antifraud: {
+    title: '防詐騙宣導',
+    html: `
+      <p>近期詐騙手法層出不窮，仁智教育 JZ 特此提醒所有家長提高警覺，切勿輕信不明來電或陌生簡訊：</p>
+      <h4>一、本團隊「絕對不會」做的事</h4>
+      <ul>
+        <li>絕不會以「誤設分期付款」、「重複扣款」、「報名系統出錯」等理由要求您操作 ATM、網路銀行或購買遊戲點數。</li>
+        <li>絕不會透過非官方之私人帳號索取您的信用卡卡號、安全碼（CVV）或簡訊驗證碼（OTP）。</li>
+        <li>絕不會於非服務時間（週一至週日 9:00～21:00 以外）主動致電要求您進行金融帳戶操作。</li>
+      </ul>
+      <h4>二、唯一官方查證管道</h4>
+      <ul>
+        <li><strong>官方網站</strong>：https://jzlearn.org</li>
+        <li><strong>官方 LINE 帳號</strong>：@531gfzwd</li>
+        <li><strong>服務專線</strong>：0903383712（週一至週日 9:00～21:00）</li>
+      </ul>
+      <h4>三、遇疑似詐騙處理方式</h4>
+      <p>若您接獲任何可疑電話或訊息，請保持冷靜、切勿依對方指示操作，並立即透過本團隊官方 LINE 查證，或撥打內政部警政署 <strong>165 反詐騙諮詢專線</strong>尋求協助。</p>
+    `
+  }
+};
+
+const policyModal = document.getElementById('policyModal');
+const policyTitle = document.getElementById('policyTitle');
+const policyBody = document.getElementById('policyBody');
+const closePolicyBtn = document.getElementById('closePolicyBtn');
+const policyLinks = document.querySelectorAll('.policy-link');
+
+policyLinks.forEach((link) => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const data = policyContent[link.dataset.policy];
+    if (!data) return;
+    policyTitle.textContent = data.title;
+    policyBody.innerHTML = data.html;
+    policyModal.classList.add('open');
+  });
+});
+
+if (closePolicyBtn) {
+  closePolicyBtn.addEventListener('click', () => policyModal.classList.remove('open'));
+}
+if (policyModal) {
+  policyModal.addEventListener('click', (e) => {
+    if (e.target === policyModal) policyModal.classList.remove('open');
+  });
+}
+
