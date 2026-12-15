@@ -725,7 +725,98 @@ body {
   text-align: left;
 }
 
-/* 2027 寒假首發旗艦營隊 */
+/* 2027 寒假首發課表看板 */
+.schedule-board {
+  background: #f0f9ff;
+  border: 3px solid #7dd3fc;
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 18px 40px rgba(2, 132, 199, 0.12);
+}
+
+.schedule-header {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 18px;
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--navy);
+}
+
+.schedule-scroll {
+  overflow-x: auto;
+}
+
+.schedule-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: separate;
+  border-spacing: 6px;
+  text-align: center;
+  font-size: 13px;
+}
+
+.schedule-table th {
+  background: #38bdf8;
+  color: #fff;
+  padding: 10px 8px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 900;
+}
+
+.schedule-table td {
+  padding: 10px 10px;
+  border-radius: 10px;
+  line-height: 1.55;
+  vertical-align: middle;
+}
+
+.col-time {
+  background: #bae6fd;
+  color: #0c4a6e;
+  font-weight: 900;
+  white-space: nowrap;
+}
+
+.cell-cream {
+  background: #fef9c3;
+  color: #3f3f46;
+}
+
+.cell-craft {
+  background: #ffe4e6;
+  color: #881337;
+}
+
+.cell-craft strong {
+  font-size: 14px;
+}
+
+.cell-craft span {
+  font-size: 12px;
+  opacity: 0.9;
+}
+
+.cell-mint {
+  background: #dcfce7;
+  color: #14532d;
+  font-weight: 700;
+}
+
+.cell-lunch {
+  background: #ffedd5;
+  color: #7c2d12;
+  font-weight: 700;
+}
+
+.cell-gray {
+  background: #e2e8f0;
+  color: #334155;
+  font-weight: 700;
+}
 .flagship-card {
   background: #fff;
   border: 2px solid var(--lime);
