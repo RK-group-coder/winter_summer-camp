@@ -834,6 +834,11 @@ body {
   box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
 }
 
+.qa-card .story-card-title {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
 .qa-card::before,
 .qa-card::after {
   content: '';
