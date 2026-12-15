@@ -2280,3 +2280,134 @@ body {
     flex-direction: column;
   }
 }
+
+/* ===== 手機版：維持電腦版排版，只縮小尺寸與左右留白 ===== */
+@media (max-width: 900px) {
+  .container { padding: 0 10px; }
+  .nav-container { padding: 8px 14px; }
+  .section { padding: 34px 0; }
+  .section-title { margin-bottom: 24px; font-size: 18px; }
+  .section-title span { padding: 8px 18px; }
+
+  /* 2027 寒假營星空區：兩側幾乎滿版 */
+  #camps { padding: 20px 0 28px; }
+  #camps .container {
+    margin: 0 6px;
+    padding: 30px 8px 36px;
+    border-radius: 20px;
+  }
+  .sky-moon { width: 120px; right: -36px; }
+  .sky-saturn { width: 110px; left: -36px; }
+  .sky-blueplanet { width: 84px; right: -26px; }
+  .sky-purpleplanet { width: 56px; left: -18px; }
+  .sky-ufo { width: 60px; }
+  .sky-rocket { width: 30px; }
+  .sky-satellite { width: 70px; right: -14px; }
+  .mascot-camps { width: 56px; left: 8px; top: 6px; }
+
+  /* 課表：整張縮小放進畫面，不再左右滑動 */
+  .schedule-board {
+    padding: 8px 6px;
+    border-width: 5px;
+    border-radius: 14px;
+    margin-bottom: 22px;
+  }
+  .schedule-header { font-size: 10px; gap: 4px; margin-bottom: 8px; }
+  .schedule-scroll { overflow-x: visible; }
+  .schedule-table {
+    min-width: 0;
+    width: 100%;
+    table-layout: fixed;
+    border-spacing: 2px;
+    font-size: 8.5px;
+    line-height: 1.35;
+  }
+  .schedule-table th { padding: 4px 1px; font-size: 9px; border-radius: 5px; }
+  .schedule-table td { padding: 4px 2px; border-radius: 5px; }
+  .schedule-table th:first-child,
+  .col-time { width: 46px; font-size: 7.5px; white-space: nowrap; }
+  .cell-craft strong { font-size: 9px; }
+  .cell-craft span { font-size: 7.5px; }
+
+  /* 十大手作海報：維持兩欄 */
+  .craft-poster { padding: 12px 10px 14px; border-width: 7px; border-radius: 18px; margin-bottom: 22px; }
+  .craft-sticker-title { font-size: 22px; letter-spacing: 1px; }
+  .craft-sticker-title .title-red,
+  .craft-sticker-title .title-purple { -webkit-text-stroke: 4px #fff; }
+  .craft-learning-summary { font-size: 10px; line-height: 1.55; margin-top: 6px; }
+  .craft-head { gap: 6px; margin-bottom: 14px; }
+  .craft-head-tags span { font-size: 10px; padding: 3px 10px; }
+  .craft-list { grid-template-columns: repeat(2, 1fr); gap: 14px 10px; }
+  .craft-item:nth-child(n) { flex-direction: column; text-align: center; margin-top: 0; gap: 6px; }
+  .craft-photo { width: 100%; height: 104px; padding: 3px; border-width: 2px; border-radius: 16px; }
+  .craft-day { font-size: 9px; padding: 1px 7px; }
+  .craft-text h4 { font-size: 14px; margin-bottom: 2px; }
+  .craft-text p { font-size: 10.5px; line-height: 1.5; }
+  .craft-foot { font-size: 11px; margin-top: 16px; }
+
+  /* 課程規範黑板：維持兩欄 */
+  .story-card { padding: 16px 12px; margin-bottom: 22px; border-width: 4px; }
+  .rules-card { border-width: 6px; }
+  .story-card-title { font-size: 20px; margin-bottom: 14px; }
+  .rules-grid { grid-template-columns: repeat(2, 1fr); gap: 12px 10px; }
+  .rule-item { gap: 5px; }
+  .rule-check { font-size: 13px; }
+  .rule-item strong { font-size: 12px; }
+  .rule-item p { font-size: 10px; line-height: 1.45; }
+
+  /* QA 作業紙 */
+  .qa-card { padding-bottom: 48px; }
+  .qa-list { gap: 10px; }
+  .qa-item { padding-bottom: 8px; }
+  .qa-q { font-size: 12.5px; margin-bottom: 3px; }
+  .qa-a { font-size: 11.5px; line-height: 1.6; }
+  .mascot-qa { width: 56px; bottom: -8px; right: 8px; }
+
+  /* 師資陣容：維持左照片右介紹 */
+  .teachers-subtitle { font-size: 12px; margin: -10px auto 20px; padding: 0 6px; }
+  .teacher-profile { grid-template-columns: 38% 1fr; gap: 12px; align-items: start; }
+  .teacher-photo-frame { max-width: none; margin: 0; padding: 5px 5px 14px; }
+  .teacher-name { font-size: 15px; text-align: left; margin-bottom: 6px; }
+  .teacher-bullets { font-size: 11px; line-height: 1.7; margin: 6px 0 10px 14px; }
+  .teacher-info h3 { font-size: 13px; margin-bottom: 6px; }
+  .teacher-quote { font-size: 12.5px; line-height: 1.65; }
+  .mascot-teacher { display: none; }
+
+  /* STREAM 六角形：維持三欄 */
+  .stream-hex-band { padding: 24px 0 28px; }
+  .stream-band-title { font-size: 20px; margin-bottom: 18px; }
+  .stream-band-title span { font-size: 28px; }
+  .stream-hex-grid { grid-template-columns: repeat(3, 1fr); gap: 16px 8px; }
+  .stream-hex-item { flex-direction: column; text-align: center; gap: 6px; }
+  .hex-badge { width: 38px; height: 42px; font-size: 18px; }
+  .hex-text h4 { font-size: 11px; }
+  .hex-text p { font-size: 9.5px; line-height: 1.45; }
+
+  /* 品牌介紹：維持 2x2 */
+  .intro-grid { grid-template-columns: repeat(2, 1fr); gap: 22px 12px; }
+  .intro-item { flex-direction: column; align-items: flex-start; gap: 6px; }
+  .intro-item h3 { font-size: 13px; padding: 7px 12px; margin-bottom: 8px; border-radius: 10px; }
+  .intro-item p { font-size: 11.5px; line-height: 1.6; max-width: none; padding: 0; }
+  .intro-art { width: 32px; height: 32px; }
+
+  /* 創辦人留言 */
+  .founder-section { padding: 10px 0 36px; }
+  .crayon-quote { font-size: 19px; line-height: 1.6; }
+  .founder-sign { font-size: 14px; }
+
+  /* 頁尾 */
+  .site-footer { padding: 20px 14px 90px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 20px 14px; }
+  .footer-grid > .footer-col:first-child { grid-column: 1 / -1; }
+  .footer-col h4 { font-size: 15px; margin-bottom: 8px; }
+  .footer-col p { font-size: 12px; }
+  .footer-phone { font-size: 15px !important; }
+  .footer-qr-row { gap: 10px; }
+  .footer-qr-row .qr-card img,
+  .footer-qr-row .qr-mock { width: 64px !important; height: 64px !important; }
+  .footer-bottom-bar { gap: 14px; margin-top: 18px; }
+  .footer-bottom-bar a { font-size: 12px; }
+  .social-icons { right: 6px; bottom: 10px; gap: 6px; }
+  .social-icons a { width: 32px; height: 32px; }
+  .social-icons a svg { width: 17px; height: 17px; }
+}
