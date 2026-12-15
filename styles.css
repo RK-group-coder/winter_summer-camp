@@ -441,11 +441,10 @@ section[id] {
   max-width: 900px;
   margin: 0 auto;
   background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-top: 5px solid #38bdf8;
+  border: 10px solid #b47b44;
   border-radius: 22px;
   padding: 28px;
-  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+  box-shadow: inset 0 0 0 2px #d9a066, 0 14px 32px rgba(15, 23, 42, 0.14);
 }
 
 .venue-photos {
@@ -2523,7 +2522,7 @@ section[id] {
   .mascot-qa { width: 56px; bottom: -8px; right: 8px; }
 
   /* 教學場館 */
-  .venue-card { padding: 14px; border-radius: 16px; }
+  .venue-card { padding: 14px; border-width: 6px; border-radius: 16px; }
   .venue-photos { gap: 8px; margin-bottom: 14px; }
   .venue-photos img { border-radius: 10px; }
   .venue-info h3 { font-size: 18px; margin-bottom: 6px; }
