@@ -725,13 +725,102 @@ body {
   text-align: left;
 }
 
-/* 2027 寒假首發課表看板 */
+/* 2027 寒假首發課表看板與連續背景故事區 */
+#camps {
+  background: linear-gradient(180deg, #0284c7 0%, #1e3a8a 52%, #312e81 100%);
+  padding: 72px 0 84px;
+}
+
 .schedule-board {
   background: #f0f9ff;
   border: 3px solid #7dd3fc;
   border-radius: 24px;
   padding: 28px;
-  box-shadow: 0 18px 40px rgba(2, 132, 199, 0.12);
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.25);
+  margin-bottom: 40px;
+}
+
+.story-card {
+  background: #ffffff;
+  border-radius: 24px;
+  padding: 36px 40px;
+  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.22);
+  margin-bottom: 40px;
+  border: 6px solid #fcd34d;
+}
+
+.story-card:last-child {
+  margin-bottom: 0;
+}
+
+.story-card-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 900;
+  color: #d97706;
+  margin-bottom: 24px;
+  padding-bottom: 10px;
+  border-bottom: 3px solid #fde68a;
+}
+
+.rules-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 32px;
+}
+
+.rule-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.rule-check {
+  color: #ef4444;
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.rule-item strong {
+  display: block;
+  font-size: 17px;
+  color: var(--navy);
+  margin-bottom: 2px;
+}
+
+.rule-item p {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.qa-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.qa-item {
+  padding-bottom: 14px;
+  border-bottom: 1px dashed #cbd5e1;
+}
+
+.qa-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.qa-q {
+  font-size: 16px;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 6px;
+}
+
+.qa-a {
+  font-size: 14px;
+  color: var(--text-dark);
+  line-height: 1.7;
 }
 
 .schedule-header {
@@ -1620,6 +1709,7 @@ body {
 
   .hero-container,
   .intro-grid,
+  .rules-grid,
   .teacher-profile,
   .stream-hex-grid,
   .services-grid,
