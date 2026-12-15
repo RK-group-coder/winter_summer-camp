@@ -153,6 +153,29 @@ body {
   display: block;
 }
 
+.hero-join-btn {
+  position: absolute;
+  left: 24%;
+  bottom: 7%;
+  background: linear-gradient(135deg, #f97316, #ef4444);
+  color: #ffffff;
+  border: 2px solid #ffffff;
+  padding: clamp(6px, 1.1vw, 12px) clamp(16px, 2.8vw, 34px);
+  border-radius: 999px;
+  font-size: clamp(12px, 1.7vw, 18px);
+  font-weight: 900;
+  letter-spacing: 1px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(239, 68, 68, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  z-index: 5;
+}
+
+.hero-join-btn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 12px 24px rgba(239, 68, 68, 0.45);
+}
+
 .ad-wall-content {
   max-width: 720px;
   display: flex;
