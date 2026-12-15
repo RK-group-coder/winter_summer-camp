@@ -436,6 +436,78 @@ section[id] {
   z-index: 1;
 }
 
+/* 教學場館 */
+.venue-card {
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-top: 5px solid #38bdf8;
+  border-radius: 22px;
+  padding: 28px;
+  box-shadow: 0 14px 32px rgba(15, 23, 42, 0.08);
+}
+
+.venue-photos {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.venue-photos img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.1);
+}
+
+.venue-info h3 {
+  font-size: 24px;
+  font-weight: 900;
+  color: var(--navy);
+  margin-bottom: 10px;
+}
+
+.venue-address {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.venue-alert {
+  font-size: 16px;
+  font-weight: 900;
+  color: #dc2626;
+  margin-bottom: 10px;
+}
+
+.venue-parking {
+  font-size: 15px;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+}
+
+.venue-map-btn {
+  display: inline-block;
+  background: #0284c7;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 900;
+  padding: 10px 22px;
+  border-radius: 999px;
+  box-shadow: 0 4px 12px rgba(2, 132, 199, 0.28);
+  transition: transform 0.2s ease;
+}
+
+.venue-map-btn:hover {
+  transform: translateY(-2px);
+}
+
 /* 師資陣容 */
 .teachers-subtitle {
   text-align: center;
@@ -2449,6 +2521,16 @@ section[id] {
   .qa-q { font-size: 12.5px; margin-bottom: 3px; }
   .qa-a { font-size: 11.5px; line-height: 1.6; }
   .mascot-qa { width: 56px; bottom: -8px; right: 8px; }
+
+  /* 教學場館 */
+  .venue-card { padding: 14px; border-radius: 16px; }
+  .venue-photos { gap: 8px; margin-bottom: 14px; }
+  .venue-photos img { border-radius: 10px; }
+  .venue-info h3 { font-size: 18px; margin-bottom: 6px; }
+  .venue-address { font-size: 13.5px; margin-bottom: 6px; }
+  .venue-alert { font-size: 13.5px; margin-bottom: 6px; }
+  .venue-parking { font-size: 12.5px; margin-bottom: 12px; }
+  .venue-map-btn { font-size: 12.5px; padding: 8px 16px; }
 
   /* 師資陣容：維持左照片右介紹 */
   .teachers-subtitle { font-size: 12px; margin: -10px auto 20px; padding: 0 6px; }
