@@ -875,24 +875,30 @@ body {
 
 .craft-photo {
   flex-shrink: 0;
-  width: 168px;
-  height: 148px;
+  width: 210px;
+  height: 200px;
   border: 3px dashed #1f2937;
-  border-radius: 58% 42% 55% 45% / 50% 55% 45% 50%;
-  background: #fff;
+  border-radius: 36px 28px 36px 28px;
+  background: #fdebc8;
   overflow: hidden;
+  padding: 6px;
   box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
 }
 
 .craft-item:nth-child(even) .craft-photo {
-  border-radius: 42% 58% 46% 54% / 55% 45% 55% 45%;
+  border-radius: 28px 36px 28px 36px;
 }
 
 .craft-photo img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   display: block;
+}
+
+.craft-photo img[src*="glider"],
+.craft-photo img[src*="jeep"] {
+  mix-blend-mode: multiply;
 }
 
 .craft-day {
@@ -933,7 +939,7 @@ body {
   .craft-poster { padding: 18px 16px 22px; border-width: 10px; }
   .craft-list { grid-template-columns: 1fr; gap: 18px; }
   .craft-item:nth-child(n) { flex-direction: row; text-align: left; margin-top: 0; }
-  .craft-photo { width: 120px; height: 108px; }
+  .craft-photo { width: 150px; height: 140px; }
   .craft-head { flex-direction: column; align-items: flex-start; }
   .craft-head-tags { flex-direction: row; }
 }
