@@ -2136,7 +2136,112 @@ body {
   font-weight: 700;
 }
 
-/* RWD */
+/* 手機版完整優化 */
+@media (max-width: 900px) {
+  .nav-container {
+    position: relative;
+  }
+  .nav-links.open {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: #ffffff;
+    padding: 16px 24px;
+    gap: 12px;
+    border-bottom: 3px solid #7dd3fc;
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+    z-index: 150;
+  }
+  .section {
+    padding: 48px 0;
+  }
+  .section-title {
+    font-size: 22px;
+    margin-bottom: 32px;
+  }
+  .section-title span {
+    padding: 10px 24px;
+  }
+  .hero-wall-section {
+    padding: 20px 0 12px;
+  }
+  .hero-ad-wall {
+    border-radius: 16px;
+  }
+  .hero-join-btn {
+    left: 22%;
+    bottom: 6%;
+    padding: 5px 14px;
+    font-size: 11px;
+  }
+  #camps {
+    padding: 32px 0 48px;
+  }
+  #camps .container {
+    padding: 40px 14px 48px;
+    border-radius: 22px;
+  }
+  .schedule-board {
+    padding: 14px 12px;
+    border-width: 8px;
+    margin-bottom: 28px;
+  }
+  .story-card {
+    padding: 24px 18px;
+    margin-bottom: 28px;
+  }
+  .rules-card {
+    border-width: 7px;
+  }
+  .qa-card::before,
+  .qa-card::after {
+    width: 68px;
+    height: 20px;
+  }
+  .mascot-camps,
+  .mascot-qa,
+  .mascot-teacher {
+    width: 58px;
+  }
+  .mascot-teacher {
+    top: -6px;
+    right: 10px;
+  }
+  .teacher-photo-frame {
+    max-width: 240px;
+    margin: 0 auto;
+  }
+  .teacher-name {
+    font-size: 22px;
+    text-align: center;
+  }
+  .teacher-quote {
+    font-size: 18px;
+  }
+  .intro-item p {
+    max-width: none;
+    font-size: 15px;
+  }
+  .intro-art {
+    width: 52px;
+    height: 52px;
+  }
+  .social-icons {
+    right: 10px;
+    bottom: 14px;
+    gap: 8px;
+  }
+  .social-icons a {
+    width: 36px;
+    height: 36px;
+  }
+  .footer-qr-row {
+    justify-content: flex-start;
+  }
+}
 @media (max-width: 900px) {
   .nav-links {
     display: none;

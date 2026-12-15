@@ -1,9 +1,19 @@
-// 0. 導覽列選中狀態切換
+// 0. 導覽列選中狀態切換與手機漢堡選單
 const navLinkItems = document.querySelectorAll('.nav-link');
+const navLinksEl = document.getElementById('navLinks');
+const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+
+if (mobileMenuBtn && navLinksEl) {
+  mobileMenuBtn.addEventListener('click', () => {
+    navLinksEl.classList.toggle('open');
+  });
+}
+
 navLinkItems.forEach((link) => {
   link.addEventListener('click', () => {
     navLinkItems.forEach((l) => l.classList.remove('active'));
     link.classList.add('active');
+    if (navLinksEl) navLinksEl.classList.remove('open');
   });
 });
 
