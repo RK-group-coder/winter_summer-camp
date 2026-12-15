@@ -97,12 +97,14 @@ const heroRegisterBtn = document.getElementById('heroRegisterBtn');
 if (heroRegisterBtn) {
   heroRegisterBtn.addEventListener('click', () => openModal('2027 寒假首發・STREAM 素養探索實作營'));
 }
-openModalNav.addEventListener('click', () => openModal());
+if (openModalNav) openModalNav.addEventListener('click', () => openModal());
 if (fabRegister) fabRegister.addEventListener('click', () => openModal());
-closeModalBtn.addEventListener('click', closeModal);
-registerModal.addEventListener('click', (e) => {
-  if (e.target === registerModal) closeModal();
-});
+if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
+if (registerModal) {
+  registerModal.addEventListener('click', (e) => {
+    if (e.target === registerModal) closeModal();
+  });
+}
 
 const flagshipRegisterBtn = document.getElementById('flagshipRegisterBtn');
 if (flagshipRegisterBtn) {

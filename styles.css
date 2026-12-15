@@ -376,6 +376,10 @@ body {
   padding: 72px 0;
 }
 
+section[id] {
+  scroll-margin-top: 88px;
+}
+
 .section-title {
   text-align: center;
   font-size: 30px;
