@@ -727,8 +727,15 @@ body {
 
 /* 2027 寒假首發課表看板與連續背景故事區 */
 #camps {
-  background: linear-gradient(180deg, rgba(2, 132, 199, 0.22) 0%, rgba(30, 58, 138, 0.28) 52%, rgba(49, 46, 129, 0.32) 100%);
-  padding: 72px 0 84px;
+  background: transparent;
+  padding: 56px 0 72px;
+}
+
+#camps .container {
+  background: linear-gradient(180deg, #0284c7 0%, #1e3a8a 52%, #312e81 100%);
+  border-radius: 32px;
+  padding: 56px 36px;
+  box-shadow: 0 24px 48px rgba(15, 23, 42, 0.22);
 }
 
 .schedule-board {
