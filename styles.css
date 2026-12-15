@@ -756,9 +756,186 @@ body {
 
 #camps .section-title,
 #camps .schedule-board,
+#camps .craft-poster,
 #camps .story-card {
   position: relative;
   z-index: 2;
+}
+
+/* 十大手作教具海報 */
+.craft-poster {
+  background:
+    radial-gradient(ellipse 40% 16% at 15% 8%, rgba(255, 255, 255, 0.9), transparent 70%),
+    radial-gradient(ellipse 36% 14% at 88% 45%, rgba(255, 255, 255, 0.85), transparent 70%),
+    radial-gradient(ellipse 40% 14% at 20% 82%, rgba(255, 255, 255, 0.85), transparent 70%),
+    linear-gradient(180deg, #e6f2fb 0%, #fff6ea 100%);
+  border: 14px solid #f08a3c;
+  border-radius: 30px;
+  padding: 26px 34px 30px;
+  margin-bottom: 40px;
+  box-shadow: 0 18px 40px rgba(7, 13, 46, 0.4);
+}
+
+.craft-knowledge {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  background: #fde68a;
+  border: 3px solid #fff;
+  border-radius: 16px;
+  padding: 8px 12px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 0 rgba(180, 83, 9, 0.25);
+}
+
+.craft-k-label {
+  background: #ef4444;
+  color: #fff;
+  font-weight: 900;
+  font-size: 13px;
+  padding: 4px 14px;
+  border-radius: 999px;
+}
+
+.craft-k-chip {
+  background: #fff7d1;
+  border: 2px solid #f6c445;
+  color: #1e293b;
+  font-weight: 900;
+  font-size: 13px;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
+.craft-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.craft-head h3 {
+  font-size: clamp(30px, 4.4vw, 48px);
+  font-weight: 900;
+  color: #4c1d95;
+  line-height: 1.15;
+  text-shadow: 3px 3px 0 #fff, 0 0 12px rgba(255, 255, 255, 0.9);
+}
+
+.craft-head h3 span {
+  color: #b91c1c;
+}
+
+.craft-head p {
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 700;
+  color: #7c2d12;
+}
+
+.craft-head-tags {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.craft-head-tags span {
+  background: #d6b8a0;
+  color: #fff;
+  font-weight: 900;
+  font-size: 14px;
+  padding: 6px 18px;
+  border-radius: 999px;
+  text-align: center;
+}
+
+.craft-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px 28px;
+}
+
+.craft-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.craft-item:nth-child(4n+3),
+.craft-item:nth-child(4n+4) {
+  flex-direction: row-reverse;
+  text-align: right;
+}
+
+.craft-item:nth-child(even) {
+  margin-top: 26px;
+}
+
+.craft-photo {
+  flex-shrink: 0;
+  width: 168px;
+  height: 148px;
+  border: 3px dashed #1f2937;
+  border-radius: 58% 42% 55% 45% / 50% 55% 45% 50%;
+  background: #fff;
+  overflow: hidden;
+  box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
+}
+
+.craft-item:nth-child(even) .craft-photo {
+  border-radius: 42% 58% 46% 54% / 55% 45% 55% 45%;
+}
+
+.craft-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.craft-day {
+  display: inline-block;
+  background: #fb923c;
+  color: #fff;
+  font-size: 12px;
+  font-weight: 900;
+  padding: 2px 10px;
+  border-radius: 999px;
+  margin-bottom: 4px;
+}
+
+.craft-text h4 {
+  font-size: 22px;
+  font-weight: 900;
+  color: #c2410c;
+  margin-bottom: 4px;
+}
+
+.craft-text p {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.craft-foot {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 15px;
+  font-weight: 900;
+  color: #9a3412;
+  letter-spacing: 1px;
+}
+
+@media (max-width: 900px) {
+  .craft-poster { padding: 18px 16px 22px; border-width: 10px; }
+  .craft-list { grid-template-columns: 1fr; gap: 18px; }
+  .craft-item:nth-child(n) { flex-direction: row; text-align: left; margin-top: 0; }
+  .craft-photo { width: 120px; height: 108px; }
+  .craft-head { flex-direction: column; align-items: flex-start; }
+  .craft-head-tags { flex-direction: row; }
 }
 
 /* 星空裝飾層 */
