@@ -97,6 +97,10 @@ const heroRegisterBtn = document.getElementById('heroRegisterBtn');
 if (heroRegisterBtn) {
   heroRegisterBtn.addEventListener('click', () => openModal('2027 寒假首發・STREAM 素養探索實作營'));
 }
+const pricingRegisterBtn = document.getElementById('pricingRegisterBtn');
+if (pricingRegisterBtn) {
+  pricingRegisterBtn.addEventListener('click', () => openModal('2027 寒假首發・STREAM 素養探索實作營'));
+}
 if (openModalNav) openModalNav.addEventListener('click', () => openModal());
 if (fabRegister) fabRegister.addEventListener('click', () => openModal());
 if (closeModalBtn) closeModalBtn.addEventListener('click', closeModal);
